@@ -31,7 +31,7 @@ Software developer focused on **Java, Spring Boot, and backend engineering**. In
 
 ## Featured Projects
 
-### [RaySnip releases] (https://github.com/bossshhh/raysnip-releases)
+### [raysnip-releases] (https://github.com/bossshhh/raysnip-releases)
 
 Inventory and order-management platform built with Java, Spring Boot, PostgreSQL, and React.
 
