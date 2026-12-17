@@ -31,7 +31,7 @@ Software developer focused on **Java, Spring Boot, and backend engineering**. In
 
 ## Featured Projects
 
-### [StockFlow](https://github.com/bossshhh/stockflow)
+### [RaySnip releases] (https://github.com/bossshhh/raysnip-releases)
 
 Inventory and order-management platform built with Java, Spring Boot, PostgreSQL, and React.
 
