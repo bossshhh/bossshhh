@@ -31,9 +31,9 @@ Software developer focused on **Java, Spring Boot, and backend engineering**. In
 
 ## Featured Projects
 
-### [raysnip-releases] (https://github.com/bossshhh/raysnip-releases)
+### [raysnip-releases](https://github.com/bossshhh/raysnip-releases)
 
-Inventory and order-management platform built with Java, Spring Boot, PostgreSQL, and React.
+A screenshot and annotation tool for Windows that saves the screenshot and your markings together as one image
 
 ### [Semantic Segmentation of Road Scenes](https://github.com/bossshhh/Semantic-Segmentation-of-road-scenes)
 
